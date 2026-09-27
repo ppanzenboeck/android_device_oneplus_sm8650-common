@@ -374,6 +374,8 @@ PRODUCT_SHIPPING_API_LEVEL += $(BOARD_SHIPPING_API_LEVEL)
 # Soong namespaces
 PRODUCT_SOONG_NAMESPACES += \
     $(LOCAL_PATH) \
+    hardware/nxp/keymint/generic \
+    hardware/nxp/weaver/generic \
     hardware/oplus
 
 # Storage
