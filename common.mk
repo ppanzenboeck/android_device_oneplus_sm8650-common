@@ -520,6 +520,7 @@ $(call inherit-product, vendor/oneplus/sm8650-common/sm8650-common-vendor.mk)
 DERPFEST_BUILD_TYPE := Official
 TARGET_DISABLE_EPPE := true
 DERPFEST_VERSION_APPEND_TIME_OF_DAY := true
+TARGET_SUPPORTS_NOTIFICATION_SUMMARIES := true
 
 # Remove Packages
 PRODUCT_PACKAGES += \
